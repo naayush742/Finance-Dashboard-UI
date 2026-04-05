@@ -1,11 +1,6 @@
 # Financial Dashboard
 
 A modern, responsive financial dashboard application for tracking and understanding financial activity with role-based access control.
-
-![Dashboard Preview](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)
-![React](https://img.shields.io/badge/React-18-blue)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-
 ## 🌟 Features
 
 ### Core Features
