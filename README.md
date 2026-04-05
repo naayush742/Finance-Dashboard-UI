@@ -322,21 +322,10 @@ Potential improvements for production:
    - Export CSV and verify format
    - Export JSON and verify structure
 
-## 📄 License
-
-MIT License - feel free to use this project for learning or portfolio purposes.
 
 ## 👨‍💻 Author
 
 Built as a demonstration of modern frontend development practices.
 
-## 🙏 Acknowledgments
 
-- React team for amazing framework
-- Chart.js for beautiful charts
-- Lucide for clean icons
-- Community for best practices
 
----
-
-**Note**: This is a demonstration project. For production use, implement proper backend authentication, data validation, and security measures.
